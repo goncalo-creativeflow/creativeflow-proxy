@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "https://creative-crm.lovable.app/$1"
+    }
+  ]
+}
